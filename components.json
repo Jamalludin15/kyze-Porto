@@ -1,0 +1,14 @@
+{
+  "name": "jamalludin-portfolio-shadcn",
+  "version": "1.0.0",
+  "components": [
+    "button",
+    "card",
+    "badge",
+    "input",
+    "textarea",
+    "label",
+    "dialog",
+    "separator"
+  ]
+}
