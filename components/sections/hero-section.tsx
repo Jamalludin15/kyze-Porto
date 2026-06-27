@@ -54,7 +54,7 @@ export function HeroSection() {
               <Button as="a" href="https://github.com/Jamalludin15?tab=repositories" variant="secondary" className="min-w-[190px]" target="_blank" rel="noreferrer">
                 <Github className="mr-2 h-4 w-4" /> GitHub
               </Button>
-              <Button as="a" href="https://www.linkedin.com/in/jamal-ludin-28834b306?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" variant="secondary" className="min-w-[190px]" target="_blank" rel="noreferrer">
+              <Button as="a" href="https://www.linkedin.com/in/jamalludin-28834b306" variant="secondary" className="min-w-[190px]" target="_blank" rel="noreferrer">
                 <Linkedin className="mr-2 h-4 w-4" /> LinkedIn
               </Button>
               <Button as="a" href="#contact" variant="ghost" className="min-w-[190px] border border-cyan-300/20 text-cyan-300">

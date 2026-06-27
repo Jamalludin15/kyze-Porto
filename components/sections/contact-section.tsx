@@ -63,9 +63,9 @@ export function ContactSection() {
                 <div className="rounded-3xl bg-fuchsia-500/10 p-3 text-fuchsia-300"><Sparkles className="h-5 w-5" /></div>
                 <div>
                   <p className="text-sm font-semibold text-slate-100">LinkedIn</p>
-                    <p className="text-sm">
-                      <a href="https://www.linkedin.com/in/jamal-ludin-28834b306?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" rel="noreferrer" className="text-slate-400 hover:underline">linkedin.com/in/jamal-ludin-28834b306</a>
-                    </p>
+                      <p className="text-sm">
+                        <a href="https://www.linkedin.com/in/jamalludin-28834b306" target="_blank" rel="noreferrer" className="text-slate-400 hover:underline">linkedin.com/in/jamalludin-28834b306</a>
+                      </p>
                 </div>
               </div>
                 <div className="flex items-start gap-4 rounded-3xl border border-white/10 bg-slate-950/80 p-5">

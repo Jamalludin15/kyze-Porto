@@ -27,7 +27,7 @@ export function Navbar() {
           <Link href="https://github.com/jamalludin" target="_blank" rel="noreferrer" className="rounded-full border border-white/10 bg-white/5 p-2 text-slate-100 transition hover:border-cyan-300 hover:text-cyan-300">
             <Github className="h-4 w-4" />
           </Link>
-          <Link href="https://www.linkedin.com/in/jamalludin" target="_blank" rel="noreferrer" className="rounded-full border border-white/10 bg-white/5 p-2 text-slate-100 transition hover:border-blue-500 hover:text-blue-500">
+          <Link href="https://www.linkedin.com/in/jamalludin-28834b306" target="_blank" rel="noreferrer" className="rounded-full border border-white/10 bg-white/5 p-2 text-slate-100 transition hover:border-blue-500 hover:text-blue-500">
             <Linkedin className="h-4 w-4" />
           </Link>
         </div>
